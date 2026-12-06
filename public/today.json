@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "ADD PROTECTIVE MATERIAL TO",
+      "title": "WRITTEN MESSAGE",
       "level": 1,
       "words": [
-        "CUSHION",
-        "INSULATE",
-        "LINE",
-        "PAD"
+        "COMMUNICATION",
+        "DISPATCH",
+        "LETTER",
+        "MISSIVE"
       ]
     },
     {
-      "title": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+      "title": "IDENTIFYING TRAIT",
       "level": 2,
       "words": [
-        "BUB",
-        "BUSTER",
-        "JACK",
-        "MAC"
+        "CALLING CARD",
+        "HALLMARK",
+        "SIGNATURE",
+        "STAMP"
       ]
     },
     {
-      "title": "SPACESHIP FEATURES",
+      "title": "PLACES TO GET THE TEA",
       "level": 3,
       "words": [
-        "AIRLOCK",
-        "COCKPIT",
-        "POD",
-        "THRUSTER"
+        "GRAPEVINE",
+        "TABLOID",
+        "TEAPOT",
+        "WATER COOLER"
       ]
     },
     {
-      "title": "WHAT \"MOBILE\" MIGHT REFER TO",
+      "title": "STREET ___",
       "level": 4,
       "words": [
-        "ALABAMA CITY",
-        "CALDER SCULPTURE",
-        "PHONE",
-        "PORTABLE"
+        "ADDRESS",
+        "FIGHTER",
+        "LEGAL",
+        "SMARTS"
       ]
     }
   ]
