@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "WRITTEN MESSAGE",
+      "title": "RIFFLE (THROUGH)",
       "level": 1,
       "words": [
-        "COMMUNICATION",
-        "DISPATCH",
-        "LETTER",
-        "MISSIVE"
+        "FLIP",
+        "LEAF",
+        "SKIM",
+        "THUMB"
       ]
     },
     {
-      "title": "IDENTIFYING TRAIT",
+      "title": "PARTS OF A MUSHROOM",
       "level": 2,
       "words": [
-        "CALLING CARD",
-        "HALLMARK",
-        "SIGNATURE",
-        "STAMP"
+        "CAP",
+        "GILLS",
+        "SPORES",
+        "STEM"
       ]
     },
     {
-      "title": "PLACES TO GET THE TEA",
+      "title": "___ LIGHT",
       "level": 3,
       "words": [
-        "GRAPEVINE",
-        "TABLOID",
-        "TEAPOT",
-        "WATER COOLER"
+        "BUD",
+        "PILOT",
+        "TRAFFIC",
+        "UV"
       ]
     },
     {
-      "title": "STREET ___",
+      "title": "BIG CATS MINUS FIRST LETTER",
       "level": 4,
       "words": [
-        "ADDRESS",
-        "FIGHTER",
-        "LEGAL",
-        "SMARTS"
+        "ANTHER",
+        "IGER",
+        "ION",
+        "UMA"
       ]
     }
   ]
