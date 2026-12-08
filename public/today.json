@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "RIFFLE (THROUGH)",
+      "title": "EXTEND WITH EFFORT",
       "level": 1,
       "words": [
-        "FLIP",
-        "LEAF",
-        "SKIM",
-        "THUMB"
+        "CRANE",
+        "REACH",
+        "STRAIN",
+        "STRETCH"
       ]
     },
     {
-      "title": "PARTS OF A MUSHROOM",
+      "title": "THINGS WITH NUMBERED BUTTONS",
       "level": 2,
       "words": [
-        "CAP",
-        "GILLS",
-        "SPORES",
-        "STEM"
+        "ATM",
+        "CALCULATOR",
+        "ELEVATOR",
+        "TELEPHONE"
       ]
     },
     {
-      "title": "___ LIGHT",
+      "title": "COFFEE-MAKING VERBS",
       "level": 3,
       "words": [
-        "BUD",
-        "PILOT",
-        "TRAFFIC",
-        "UV"
+        "BREW",
+        "GRIND",
+        "MEASURE",
+        "POUR"
       ]
     },
     {
-      "title": "BIG CATS MINUS FIRST LETTER",
+      "title": "STARTING WITH TABLEWARE",
       "level": 4,
       "words": [
-        "ANTHER",
-        "IGER",
-        "ION",
-        "UMA"
+        "CUPID",
+        "FORKLIFT",
+        "PLATEAU",
+        "SPOONERISM"
       ]
     }
   ]
