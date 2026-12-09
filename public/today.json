@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "EXTEND WITH EFFORT",
+      "title": "GLIMPSE",
       "level": 1,
       "words": [
-        "CRANE",
-        "REACH",
-        "STRAIN",
-        "STRETCH"
+        "GANDER",
+        "GLANCE",
+        "LOOK",
+        "PEEP"
       ]
     },
     {
-      "title": "THINGS WITH NUMBERED BUTTONS",
+      "title": "SCUBA GEAR",
       "level": 2,
       "words": [
-        "ATM",
-        "CALCULATOR",
-        "ELEVATOR",
-        "TELEPHONE"
+        "FINS",
+        "MASK",
+        "REGULATOR",
+        "TANK"
       ]
     },
     {
-      "title": "COFFEE-MAKING VERBS",
+      "title": "ZODIAC SYMBOLS",
       "level": 3,
       "words": [
-        "BREW",
-        "GRIND",
-        "MEASURE",
-        "POUR"
+        "BULL",
+        "LION",
+        "RAM",
+        "SCALES"
       ]
     },
     {
-      "title": "STARTING WITH TABLEWARE",
+      "title": "SILLY ___",
       "level": 4,
       "words": [
-        "CUPID",
-        "FORKLIFT",
-        "PLATEAU",
-        "SPOONERISM"
+        "BILLY",
+        "GOOSE",
+        "PUTTY",
+        "STRING"
       ]
     }
   ]
