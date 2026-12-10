@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "GLIMPSE",
+      "title": "EXPRESSIONS OF AGREEMENT",
       "level": 1,
       "words": [
-        "GANDER",
-        "GLANCE",
-        "LOOK",
-        "PEEP"
+        "INDEED",
+        "NO DOUBT",
+        "SURE",
+        "TOTALLY"
       ]
     },
     {
-      "title": "SCUBA GEAR",
+      "title": "RECTANGULAR BLOCKS",
       "level": 2,
       "words": [
-        "FINS",
-        "MASK",
-        "REGULATOR",
-        "TANK"
+        "BRICK",
+        "MEATLOAF",
+        "SHOEBOX",
+        "TOASTER"
       ]
     },
     {
-      "title": "ZODIAC SYMBOLS",
+      "title": "BANDS WITH UNHEALTHY-SOUNDING NAMES",
       "level": 3,
       "words": [
-        "BULL",
-        "LION",
-        "RAM",
-        "SCALES"
+        "GARBAGE",
+        "GERMS",
+        "POISON",
+        "RANCID"
       ]
     },
     {
-      "title": "SILLY ___",
+      "title": "ENDING IN FRUITS",
       "level": 4,
       "words": [
-        "BILLY",
-        "GOOSE",
-        "PUTTY",
-        "STRING"
+        "DISAPPEAR",
+        "MINIFIG",
+        "PEPLUM",
+        "SUBLIME"
       ]
     }
   ]
