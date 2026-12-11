@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "EXPRESSIONS OF AGREEMENT",
+      "title": "NOBLE TITLES",
       "level": 1,
       "words": [
-        "INDEED",
-        "NO DOUBT",
-        "SURE",
-        "TOTALLY"
+        "COUNT",
+        "DUKE",
+        "EARL",
+        "LORD"
       ]
     },
     {
-      "title": "RECTANGULAR BLOCKS",
+      "title": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
       "level": 2,
       "words": [
-        "BRICK",
-        "MEATLOAF",
-        "SHOEBOX",
-        "TOASTER"
+        "DOTTED",
+        "EIGHTH",
+        "HALF",
+        "WHOLE"
       ]
     },
     {
-      "title": "BANDS WITH UNHEALTHY-SOUNDING NAMES",
+      "title": "CONSPICUOUS",
       "level": 3,
       "words": [
-        "GARBAGE",
-        "GERMS",
-        "POISON",
-        "RANCID"
+        "GROSS",
+        "MARKED",
+        "OBVIOUS",
+        "PATENT"
       ]
     },
     {
-      "title": "ENDING IN FRUITS",
+      "title": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
       "level": 4,
       "words": [
-        "DISAPPEAR",
-        "MINIFIG",
-        "PEPLUM",
-        "SUBLIME"
+        "CAUTIOUS",
+        "DELICATE",
+        "GENT",
+        "GINGER"
       ]
     }
   ]
