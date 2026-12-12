@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "NOBLE TITLES",
+      "title": "PERSONAL WELL-BEING",
       "level": 1,
       "words": [
-        "COUNT",
-        "DUKE",
-        "EARL",
-        "LORD"
+        "BENEFIT",
+        "GOOD",
+        "INTEREST",
+        "SAKE"
       ]
     },
     {
-      "title": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+      "title": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
       "level": 2,
       "words": [
-        "DOTTED",
-        "EIGHTH",
-        "HALF",
-        "WHOLE"
+        "GORILLA",
+        "HEDGEHOG",
+        "PLUMBER",
+        "TOMB RAIDER"
       ]
     },
     {
-      "title": "CONSPICUOUS",
+      "title": "LEFT, IN DIFFERENT CONTEXTS",
       "level": 3,
       "words": [
-        "GROSS",
-        "MARKED",
-        "OBVIOUS",
-        "PATENT"
+        "LEFT",
+        "PORT",
+        "SINISTER",
+        "WEST"
       ]
     },
     {
-      "title": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+      "title": "ENDING IN PARTS OF THE FACE",
       "level": 4,
       "words": [
-        "CAUTIOUS",
-        "DELICATE",
-        "GENT",
-        "GINGER"
+        "DIAGNOSE",
+        "HIGHBROW",
+        "URCHIN",
+        "VERMOUTH"
       ]
     }
   ]
