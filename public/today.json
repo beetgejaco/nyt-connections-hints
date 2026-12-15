@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "KITCHEN GADGETS",
+      "title": "ASPECTS OF MUSICAL TIMING",
       "level": 1,
       "words": [
-        "MANDOLINE",
-        "PARER",
-        "PESTLE",
-        "SIEVE"
+        "BEAT",
+        "METER",
+        "RHYTHM",
+        "TEMPO"
       ]
     },
     {
-      "title": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+      "title": "THINGS MADE WITH WIRE",
       "level": 2,
       "words": [
-        "BAH",
-        "HARRUMPH",
-        "POOH",
-        "PSHAW"
+        "BIRDCAGE",
+        "BRACES",
+        "SLINKY",
+        "WHISK"
       ]
     },
     {
-      "title": "THINGS BURNED FOR SCENT",
+      "title": "SLANG FOR CAR",
       "level": 3,
       "words": [
-        "MYRRH",
-        "PALO SANTO",
-        "SAGE",
-        "SANDALWOOD"
+        "AUTO",
+        "RIDE",
+        "WHEELS",
+        "WHIP"
       ]
     },
     {
-      "title": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+      "title": "HEAVY ___",
       "level": 4,
       "words": [
-        "CANDIDE",
-        "DIRECTORY",
-        "FRANKINCENSE",
-        "PLAINTIFF"
+        "CREAM",
+        "HITTER",
+        "METAL",
+        "WATER"
       ]
     }
   ]
