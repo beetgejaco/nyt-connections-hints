@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "ASPECTS OF MUSICAL TIMING",
+      "title": "GROUP",
       "level": 1,
       "words": [
-        "BEAT",
-        "METER",
-        "RHYTHM",
-        "TEMPO"
+        "BAND",
+        "PARTY",
+        "SQUAD",
+        "TEAM"
       ]
     },
     {
-      "title": "THINGS MADE WITH WIRE",
+      "title": "MAGAZINES",
       "level": 2,
       "words": [
-        "BIRDCAGE",
-        "BRACES",
-        "SLINKY",
-        "WHISK"
+        "ESQUIRE",
+        "TIME",
+        "VARIETY",
+        "WIRED"
       ]
     },
     {
-      "title": "SLANG FOR CAR",
+      "title": "SUPER MARIO ___ GAMES",
       "level": 3,
       "words": [
-        "AUTO",
-        "RIDE",
-        "WHEELS",
-        "WHIP"
+        "BROS.",
+        "GALAXY",
+        "KART",
+        "WORLD"
       ]
     },
     {
-      "title": "HEAVY ___",
+      "title": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
       "level": 4,
       "words": [
-        "CREAM",
-        "HITTER",
-        "METAL",
-        "WATER"
+        "LESSONS",
+        "RESEEDS",
+        "TAPIRS",
+        "WAYNE'S"
       ]
     }
   ]
