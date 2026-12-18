@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "editor": "Wyna Liu",
   "categories": [
     {
-      "title": "FAIL TO INCLUDE",
+      "title": "RELATING TO SOUND",
       "level": 1,
       "words": [
-        "MISS",
-        "OMIT",
-        "OVERLOOK",
-        "SKIP"
+        "ACOUSTIC",
+        "AUDIO",
+        "PHONIC",
+        "SONIC"
       ]
     },
     {
-      "title": "THINGS THAT MAKE A CLACKING SOUND",
+      "title": "GYMNASTICS APPARATUS",
       "level": 2,
       "words": [
-        "KNITTING NEEDLES",
-        "MAHJONG TILES",
-        "TAP SHOES",
-        "TYPEWRITER"
+        "BARS",
+        "BEAM",
+        "HORSE",
+        "RINGS"
       ]
     },
     {
-      "title": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+      "title": "PARTS OF A TAILCOAT",
       "level": 3,
       "words": [
-        "GREAT MINDS",
-        "JINX",
-        "SAME",
-        "TWINS"
+        "COLLAR",
+        "CUFFS",
+        "LAPELS",
+        "TAILS"
       ]
     },
     {
-      "title": "ENDING IN LIQUORS",
+      "title": "BRASS ___",
       "level": 4,
       "words": [
-        "FRYE",
-        "HOPSCOTCH",
-        "REDRUM",
-        "VIRGIN"
+        "BAND",
+        "KNUCKLES",
+        "MONKEY",
+        "TACKS"
       ]
     }
   ]
